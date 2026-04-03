@@ -1,4 +1,6 @@
-![](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
+<!-- ![](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif) -->
+
+![](https://madrive.madko.id/de10a90d-07cd-4fee-8fd0-42fb4bf35f47/lonely-lonely-lonely.gif)
 
 - 👋 Hi, I’m @AchmadEko003
 - 👀 I’m interested in RnD, game dev, web dev, playing game
